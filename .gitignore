@@ -1,0 +1,30 @@
+# Archivos de Docker
+*.log
+*.tmp
+*.pid
+*.seed
+*.bak
+
+# Carpetas de datos de MongoDB (volúmenes locales)
+data/
+mongo1data/
+mongo2data/
+mongo3data/
+*/data/db
+*/data/configdb
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de entorno
+.env
+
+# Archivos de Visual Studio Code
+.vscode/
+.history/
+
+# Archivos de sistema de Windows
+ehthumbs.db
+Icon?
